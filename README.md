@@ -6,7 +6,7 @@ a single 23-pin AMPSEAL connector.
 ## Features
 
 * **Fused 12 V Input From the PSU**
-* **CAN Bus Connection to the Elcon Charger**
+* **CAN Bus Connection to the Elcon Charger With Split Termination**
 * **Door Interlock and HVIL Connections to the Shutdown Circuit**
 
 ![Render Preview](docs/render.jpg)
