@@ -1928,10 +1928,6 @@
 		(uuid "9d346a26-a6e0-4929-a8d7-f5f9aa83f65f")
 	)
 	(no_connect
-		(at 93.98 104.14)
-		(uuid "b83ef0dd-bccc-4f1d-9c7f-3d949e1055bb")
-	)
-	(no_connect
 		(at 93.98 96.52)
 		(uuid "c73b038c-a893-4d02-81e3-445957f88318")
 	)
@@ -4377,6 +4373,276 @@
 			)
 		)
 		(uuid "2510ea95-7d6d-4a7a-932b-df4d92e5f95b")
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x02")
+		(at 200.66 134.62 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d34ba9b1-1839-4b4c-b8cb-021516fd4d17")
+		(property "Reference" "J10"
+			(at 203.2 134.6199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Discharge"
+			(at 203.2 137.1599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "yfs:MolexMicrofitPlus1x2"
+			(at 200.66 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 200.66 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 200.66 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr" "Molex"
+			(at 200.66 134.62 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr #" "2157601002"
+			(at 200.66 134.62 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DigiKey #" "900-2157601002-ND"
+			(at 200.66 134.62 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser #" "538-215760-1002"
+			(at 200.66 134.62 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1dac4fb8-8667-47f4-a5cc-b478fad29da7")
+		)
+		(pin "2"
+			(uuid "9c60ff4c-44f5-47ea-a191-b9947e6c4a7e")
+		)
+		(instances
+			(project "charger-breakout"
+				(path "/ad85d104-2826-47ef-9b5f-d5bdc7a0f6a2"
+					(reference "J10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 180.34 135.89 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "83424db2-80be-4e39-b324-2ba08a520d3a")
+		(property "Reference" "#PWR06"
+			(at 180.34 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 180.34 140.97 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 180.34 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 180.34 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 180.34 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "93ce4e1e-e13e-4f67-80ec-2a0d4e7c979e")
+		)
+		(instances
+			(project "charger-breakout"
+				(path "/ad85d104-2826-47ef-9b5f-d5bdc7a0f6a2"
+					(reference "#PWR06")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 180.34 135.89) (xy 180.34 134.62)) (stroke (width 0) (type default)) (uuid "8580f28f-1199-4589-b68d-9428ea76a99a"))
+	(wire (pts (xy 180.34 134.62) (xy 195.58 134.62)) (stroke (width 0) (type default)) (uuid "2a41e859-67da-4226-890c-e0bdf20d034c"))
+	(wire (pts (xy 191.77 137.16) (xy 195.58 137.16)) (stroke (width 0) (type default)) (uuid "08ba52d7-ee46-466f-aae5-92021eb08907"))
+	(wire (pts (xy 93.98 104.14) (xy 99.06 104.14)) (stroke (width 0) (type default)) (uuid "c4ce6d72-6fc5-45a2-943a-76f694ea2f71"))
+	(rectangle
+		(start 170.18 128.27)
+		(end 219.71 144.78)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "c40f004b-f3f3-4d8c-a89d-de1d1a32624a")
+	)
+	(text "Discharge"
+		(exclude_from_sim no)
+		(at 176.53 127.0 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "5f7f6a8a-8064-4c62-9fff-5e3255df3496")
+	)
+	(global_label "DISCHRG_LV+"
+		(shape bidirectional)
+		(at 191.77 137.16 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "2837df9c-fc28-40a3-97f5-94fc534ace5c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 175.9033 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "DISCHRG_LV+"
+		(shape bidirectional)
+		(at 99.06 104.14 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "7125d143-b800-4122-8a9c-bb112f7a55f9")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 114.9267 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 	)
 	(sheet_instances
 		(path "/"
